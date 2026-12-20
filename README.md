@@ -1,31 +1,27 @@
 <div align="center">
 
+[![LjConnect — full-stack software developer, .NET, Angular, SQL and APIs](assets/ljconnect-banner.png)](https://lijoantony7.github.io/lj-connect/)
+
 # Lijo Antony
 
-**FULL-STACK SOFTWARE DEVELOPER**
+I build software, explore engineering ideas and learn by developing working prototypes.
 
-.NET · Angular · Software Developer
-
-I build software, explore ideas, and learn by developing working prototypes.
-
-[**Portfolio**](https://lijoantony7.github.io/lj-connect/) &nbsp;·&nbsp; [**Projects**](https://lijoantony7.github.io/lj-connect/projects.html) &nbsp;·&nbsp; [**Career**](https://lijoantony7.github.io/lj-connect/career.html) &nbsp;·&nbsp; [**Engineering Lab**](https://lijoantony7.github.io/lj-connect/lab.html)
+[**Portfolio**](https://lijoantony7.github.io/lj-connect/) · [**Career & skills**](https://lijoantony7.github.io/lj-connect/career.html) · [**Contact**](https://lijoantony7.github.io/lj-connect/contact.html)
 
 </div>
 
----
+## Explore LjConnect
+
+| | |
+| :--- | :--- |
+| [**Build**](https://lijoantony7.github.io/lj-connect/projects.html) | Selected projects, prototypes and case studies |
+| [**Engineer**](https://lijoantony7.github.io/lj-connect/engineering.html) | Architecture, design considerations and trade-offs |
+| [**Experiment**](https://lijoantony7.github.io/lj-connect/lab.html) | Interactive engineering demos with synthetic data |
+| [**Learn**](https://lijoantony7.github.io/lj-connect/learn.html) | Technical learning roadmap and practical notes |
 
 ## Engineering focus
 
 My professional background includes enterprise procurement software, full-stack application development, REST APIs, business logic and database-driven workflows. I enjoy breaking down complex requirements into maintainable software.
-
-## Professional toolkit
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-334155?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 | Area | Practical focus |
 | :--- | :--- |
@@ -34,22 +30,23 @@ My professional background includes enterprise procurement software, full-stack 
 | Data | SQL Server, Entity Framework Core |
 | Development | Git, GitHub, Jira |
 
-## Learning & exploration
+## Selected engineering explorations
 
-| Currently exploring | Focus |
-| :--- | :--- |
-| Cloud & DevOps | Azure, deployment workflows and CI/CD |
-| Software architecture | Distributed systems, microservices and containers |
-| AI & automation | Local AI agents, workflow automation and machine learning fundamentals |
+- [**All Clubs**](https://lijoantony7.github.io/lj-connect/project-all-clubs.html) — membership workflows and permission boundaries.
+- [**Microservices**](https://lijoantony7.github.io/lj-connect/project-microservices.html) — service separation, gateway routing and failure handling.
+- [**Astronomy Hybrid App**](https://lijoantony7.github.io/lj-connect/project-astronomy.html) — persistent favourites using .NET MAUI and Blazor.
+- [**Parallel Heat Simulation**](https://lijoantony7.github.io/lj-connect/project-heat-simulation.html) — numerical iteration and serial/parallel performance analysis.
 
-## Projects & engineering notes
+Most of my repositories are private personal learning experiments, not commercial products. The portfolio contains summaries and illustrative demos rather than private source code.
 
-Most of my repositories are personal experiments, built to practise engineering concepts or turn an idea into a working prototype. They are kept private; selected project summaries and conceptual demonstrations are available on my portfolio.
+## Currently learning
 
-- [**Engineering case studies**](https://lijoantony7.github.io/lj-connect/projects.html) — problems, design decisions and trade-offs.
-- [**Interactive engineering lab**](https://lijoantony7.github.io/lj-connect/lab.html) — small browser-based demonstrations with synthetic data.
-- [**Technical interests**](https://lijoantony7.github.io/lj-connect/ideas.html) — ideas I'm exploring.
+- **Cloud & DevOps:** Azure deployment, CI/CD and automated checks.
+- **Architecture:** domain modelling, service boundaries and containers.
+- **AI & machine learning:** local AI automation, regression and model evaluation.
+
+[Learning roadmap and notes →](https://lijoantony7.github.io/lj-connect/learn.html)
 
 ---
 
-[Professional enquiries](https://lijoantony7.github.io/lj-connect/contact.html)
+[Try the public demo verification checks](https://lijoantony7.github.io/lj-connect/lab.html#verification) · [Professional enquiries](https://lijoantony7.github.io/lj-connect/contact.html)
