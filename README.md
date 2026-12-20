@@ -14,10 +14,10 @@ I build software, explore engineering ideas and learn by developing working prot
 
 | | |
 | :--- | :--- |
-| [**Build**](https://lijoantony7.github.io/lj-connect/projects.html) | Selected projects, prototypes and case studies |
-| [**Engineer**](https://lijoantony7.github.io/lj-connect/engineering.html) | Architecture, design considerations and trade-offs |
-| [**Experiment**](https://lijoantony7.github.io/lj-connect/lab.html) | Interactive engineering demos with synthetic data |
-| [**Learn**](https://lijoantony7.github.io/lj-connect/learn.html) | Technical learning roadmap and practical notes |
+| [**Projects**](https://lijoantony7.github.io/lj-connect/projects.html) | Selected projects, prototypes and case studies |
+| [**Engineering**](https://lijoantony7.github.io/lj-connect/engineering.html) | Technical concepts, glossary, trade-offs and knowledge checks |
+| [**Labs**](https://lijoantony7.github.io/lj-connect/lab.html) | Interactive engineering and machine learning demos with synthetic data |
+| [**Roadmaps**](https://lijoantony7.github.io/lj-connect/learn.html) | Eight structured technical roadmaps with source links and exercises |
 
 ## Engineering focus
 
