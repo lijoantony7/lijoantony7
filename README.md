@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Lijo Antony
 
-<!--
-**lijoantony7/lijoantony7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack software developer · .NET & Angular**
 
-Here are some ideas to get you started:
+I build software, explore system architecture and turn ideas into working prototypes. My professional experience includes enterprise procurement applications, REST APIs, business logic and database-driven workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Explore Lijo Connect — my portfolio →](https://lijoantony7.github.io/lijo-connect/)**
+
+## Core technologies
+
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, REST APIs |
+| Frontend | Angular, TypeScript, HTML, CSS |
+| Data | SQL Server, Entity Framework Core |
+| Development | Git, GitHub, Jira |
+
+## What I'm exploring
+
+- Cloud infrastructure, Azure and DevOps
+- Distributed systems, microservices and containers
+- AI agents, automation and machine learning
+
+## Projects & ideas
+
+I develop personal projects to test ideas, improve my engineering skills and understand how different technologies fit together. These are learning experiments and prototypes, not commercial products.
+
+Visit **[Lijo Connect](https://lijoantony7.github.io/lijo-connect/)** to explore selected projects, technical approaches and professional experience.
+
+[Projects](https://lijoantony7.github.io/lijo-connect/projects.html) · [Career](https://lijoantony7.github.io/lijo-connect/career.html) · [Ideas](https://lijoantony7.github.io/lijo-connect/ideas.html) · [Contact](https://lijoantony7.github.io/lijo-connect/contact.html)
