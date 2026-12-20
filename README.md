@@ -8,7 +8,7 @@
 
 I build software, explore ideas, and learn by developing working prototypes.
 
-[**Portfolio**](https://lijoantony7.github.io/lijo-connect/) &nbsp;·&nbsp; [**Projects**](https://lijoantony7.github.io/lijo-connect/projects.html) &nbsp;·&nbsp; [**Career**](https://lijoantony7.github.io/lijo-connect/career.html) &nbsp;·&nbsp; [**Engineering Lab**](https://lijoantony7.github.io/lijo-connect/lab.html)
+[**Portfolio**](https://lijoantony7.github.io/lj-connect/) &nbsp;·&nbsp; [**Projects**](https://lijoantony7.github.io/lj-connect/projects.html) &nbsp;·&nbsp; [**Career**](https://lijoantony7.github.io/lj-connect/career.html) &nbsp;·&nbsp; [**Engineering Lab**](https://lijoantony7.github.io/lj-connect/lab.html)
 
 </div>
 
@@ -46,10 +46,10 @@ My professional background includes enterprise procurement software, full-stack 
 
 Most of my repositories are personal experiments, built to practise engineering concepts or turn an idea into a working prototype. They are kept private; selected project summaries and conceptual demonstrations are available on my portfolio.
 
-- [**Engineering case studies**](https://lijoantony7.github.io/lijo-connect/projects.html) — problems, design decisions and trade-offs.
-- [**Interactive engineering lab**](https://lijoantony7.github.io/lijo-connect/lab.html) — small browser-based demonstrations with synthetic data.
-- [**Technical interests**](https://lijoantony7.github.io/lijo-connect/ideas.html) — ideas I'm exploring.
+- [**Engineering case studies**](https://lijoantony7.github.io/lj-connect/projects.html) — problems, design decisions and trade-offs.
+- [**Interactive engineering lab**](https://lijoantony7.github.io/lj-connect/lab.html) — small browser-based demonstrations with synthetic data.
+- [**Technical interests**](https://lijoantony7.github.io/lj-connect/ideas.html) — ideas I'm exploring.
 
 ---
 
-[Professional enquiries](https://lijoantony7.github.io/lijo-connect/contact.html)
+[Professional enquiries](https://lijoantony7.github.io/lj-connect/contact.html)
