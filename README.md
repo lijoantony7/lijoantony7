@@ -4,7 +4,7 @@
 
 **FULL-STACK SOFTWARE DEVELOPER**
 
-.NET · Angular · Software Architecture
+.NET · Angular · Software Developer
 
 I build software, explore ideas, and learn by developing working prototypes.
 
